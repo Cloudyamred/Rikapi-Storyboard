@@ -1,0 +1,8 @@
+{
+  "name": "Rikapi Storyboard",
+  "description": "Search YouTube videos, draw real-time interactive overlays, export annotations to PNG matching native video resolution, and verify Google/YouTube account status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

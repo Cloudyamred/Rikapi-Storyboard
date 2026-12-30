@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Google Sans', 'Google Sans Text', system-ui, sans-serif;
+
+  --color-bg: #151514;
+  --color-surface: #262422;
+  --color-surface-elevated: #2B2B2B;
+  --color-surface-deep: #1E1D1C;
+
+  --color-accent: #D1A4A3;
+  --color-accent-hover: #C4938F;
+  --color-ui: #93A571;
+  --color-ui-hover: #A8BE88;
+  --color-keyframe: #C2D7AF;
+
+  --color-text-primary: #F5F5F4;
+  --color-text-muted: #9F9F9F;
+  --color-text-on-accent: #151514;
+
+  --color-border: #2B2B2B;
+  --color-border-subtle: #1E1D1C;
+  --color-destructive: #E87070;
+}
+
+:root {
+  --font-sans: 'Google Sans', 'Google Sans Text', system-ui, sans-serif;
+
+  --color-bg: #151514;
+  --color-surface: #262422;
+  --color-surface-elevated: #2B2B2B;
+  --color-surface-deep: #1E1D1C;
+
+  --color-accent: #D1A4A3;
+  --color-accent-hover: #C4938F;
+  --color-ui: #93A571;
+  --color-ui-hover: #A8BE88;
+  --color-keyframe: #C2D7AF;
+
+  --color-text-primary: #F5F5F4;
+  --color-text-muted: #9F9F9F;
+  --color-text-on-accent: #151514;
+
+  --color-border: #2B2B2B;
+  --color-border-subtle: #1E1D1C;
+  --color-destructive: #E87070;
+}
+
+/* Enforce Google Sans everywhere without exception */
+*, *::before, *::after, html, body, button, input, textarea, select, span, p, div, a, label, h1, h2, h3, h4, h5, h6 {
+  font-family: 'Google Sans', 'Google Sans Text', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+body {
+  font-family: 'Google Sans', 'Google Sans Text', sans-serif !important;
+  background-color: #151514;
+  color: #F5F5F4;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Background grid pattern matching specification */
+.app-bg {
+  background-color: #151514;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Remove default browser outline on all elements, buttons, inputs, shapes */
+*, *::before, *::after {
+  outline: none !important;
+}
+
+button:focus,
+button:focus-visible,
+input:focus,
+input:focus-visible,
+select:focus,
+select:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Custom scrollbars matching theme */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1E1D1C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2B2B2B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #93A571;
+}
+
+/* Hide scrollbar for clean horizontal scrubber while preserving scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom range slider styling for Volume and Scrubber */
+input[type="range"].slider-custom {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #2B2B2B;
+  border-radius: 9999px;
+  cursor: pointer;
+}
+
+input[type="range"].slider-custom::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #F5F5F4;
+  border: none;
+  cursor: pointer;
+  transition: transform 100ms ease;
+}
+
+input[type="range"].slider-custom::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type="range"].scrubber-custom {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #2B2B2B;
+  border-radius: 9999px;
+  cursor: pointer;
+}
+
+input[type="range"].scrubber-custom::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #D1A4A3;
+  border: none;
+  cursor: pointer;
+  transition: transform 100ms ease;
+}
+
+input[type="range"].scrubber-custom::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+/* User's signature Frosted Glass Popup Island */
+.popup-island {
+  background-color: rgba(30, 29, 28, 0.88);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
+}
+
+.popup-island-divider {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
