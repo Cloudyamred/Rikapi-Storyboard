@@ -1,8 +1,44 @@
+# Dependencies & build output
 node_modules/
 build/
 dist/
 coverage/
+
+# OS & logs
 .DS_Store
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files (keep placeholder template)
+.env
+.env.*
 .env*
 !.env.example
+
+# Secrets, keys & credentials
+secrets/
+.secrets/
+*.secret
+.secret*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*service-account*.json
+*serviceAccount*.json
+*credentials*.json
+client_secret*.json
+oauth*.json
+
+# Firebase local artifacts
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
